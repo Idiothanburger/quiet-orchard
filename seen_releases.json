@@ -46600,6 +46600,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HPT8P54M",
    "detected_at": "2026-11-07T13:03:21+00:00"
   },
+  "B0HPTGLHBS": {
+   "artist_id": "B07ZLQFCRG",
+   "artist_name": "Risa Yuzuki & Blacky",
+   "release_name": "Chronostasis",
+   "release_type": "EP",
+   "release_date": "2026-10-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HPTGLHBS",
+   "detected_at": "2026-11-28T13:03:27+00:00"
+  },
   "B0HPTHTSWT": {
    "artist_id": "B07K2N11BD",
    "artist_name": "EmoCosine & RiraN",
@@ -47149,6 +47158,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HRFPR4GR",
    "detected_at": "2026-11-24T13:03:35+00:00"
   },
+  "B0HRHRJCHB": {
+   "artist_id": "B0BRZ7Q4J1",
+   "artist_name": "Mellowcle [feat. Megurine Luka & KAITO]",
+   "release_name": "Pinky Blue",
+   "release_type": "Single",
+   "release_date": "2026-11-29",
+   "release_url": "https://music.amazon.com.au/albums/B0HRHRJCHB",
+   "detected_at": "2026-11-28T13:03:27+00:00"
+  },
   "B0HRJCB56J": {
    "artist_id": "B0041X399Q",
    "artist_name": "DECO*27 [feat. Hatsune Miku]",
@@ -47392,6 +47410,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HSCNNQR6",
    "detected_at": "2026-11-27T13:03:27+00:00"
   },
+  "B0HSS2M1YJ": {
+   "artist_id": "B079R8VX42",
+   "artist_name": "Konomi Suzuki & VISUAL ARTS / Key",
+   "release_name": "Luster piece",
+   "release_type": "Single",
+   "release_date": "2026-11-28",
+   "release_url": "https://music.amazon.com.au/albums/B0HSS2M1YJ",
+   "detected_at": "2026-11-28T13:03:27+00:00"
+  },
   "B0HSTYZKYL": {
    "artist_id": "B09NVS6ZJL",
    "artist_name": "Moimi Kashii",
@@ -47409,6 +47436,15 @@
    "release_date": "2024-10-16",
    "release_url": "https://music.amazon.com.au/albums/B0HSV5LQYM",
    "detected_at": "2026-11-25T06:03:22+00:00"
+  },
+  "B0HT65X1MT": {
+   "artist_id": "B0DLGLFQNB",
+   "artist_name": "awamizm, Somaru & anyu",
+   "release_name": "Pale Drift",
+   "release_type": "Album",
+   "release_date": "2026-11-29",
+   "release_url": "https://music.amazon.com.au/albums/B0HT65X1MT",
+   "detected_at": "2026-11-28T13:03:27+00:00"
   }
  },
  "meta": {
