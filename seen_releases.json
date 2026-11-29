@@ -266,7 +266,7 @@
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
   "B00S8GE5H2": {
-   "name": "RiraN [feat. まるもこ]",
+   "name": "RiraN [feat. Negoto Bunnyla]",
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
   "B00V07MXZC": {
@@ -47023,6 +47023,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HQT38L95",
    "detected_at": "2026-11-07T11:33:14+00:00"
   },
+  "B0HQZ9VXQH": {
+   "artist_id": "B076HWHLQP",
+   "artist_name": "Roy, A.G.O & eill",
+   "release_name": "Mamachari Sun visor",
+   "release_type": "Single",
+   "release_date": "2026-11-30",
+   "release_url": "https://music.amazon.com.au/albums/B0HQZ9VXQH",
+   "detected_at": "2026-11-29T13:03:26+00:00"
+  },
   "B0HQZHDM8X": {
    "artist_id": "B07LH5B3G1",
    "artist_name": "Sān-Z & HOYO-MiX",
@@ -47256,6 +47265,15 @@
    "release_date": "2026-11-14",
    "release_url": "https://music.amazon.com.au/albums/B0HRQJ6W7C",
    "detected_at": "2026-11-14T18:33:16+00:00"
+  },
+  "B0HRS4JS94": {
+   "artist_id": "B00S8GE5H2",
+   "artist_name": "RiraN",
+   "release_name": "Maboroshi",
+   "release_type": "Album",
+   "release_date": "2026-11-30",
+   "release_url": "https://music.amazon.com.au/albums/B0HRS4JS94",
+   "detected_at": "2026-11-29T13:03:25+00:00"
   },
   "B0HRTGZ1BG": {
    "artist_id": "B0GVQ9P36K",
