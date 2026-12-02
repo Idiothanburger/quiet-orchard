@@ -47751,6 +47751,15 @@
    "release_date": "2026-11-10",
    "release_url": "https://music.amazon.com.au/albums/B0HTKRP1MZ",
    "detected_at": "2026-12-02T16:40:38+00:00"
+  },
+  "B0HTL5KLYZ": {
+   "artist_id": "B0GXC75R2M",
+   "artist_name": "NTE10AM",
+   "release_name": "Blue Light",
+   "release_type": "Single",
+   "release_date": "2026-12-02",
+   "release_url": "https://music.amazon.com.au/albums/B0HTL5KLYZ",
+   "detected_at": "2026-12-02T18:16:12+00:00"
   }
  },
  "meta": {
