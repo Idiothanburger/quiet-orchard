@@ -930,7 +930,7 @@
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
   "B0BPHH99HD": {
-   "name": "MOTTO MUSIC",
+   "name": "MOTTO MUSIC, sobnr & n",
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
   "B0BPM1ZYC1": {
@@ -47464,6 +47464,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HRTGZ1BG",
    "detected_at": "2026-11-22T13:03:22+00:00"
   },
+  "B0HRTLRBSZ": {
+   "artist_id": "B0BPHH99HD",
+   "artist_name": "MOTTO MUSIC, Okeya & yunagi ushio",
+   "release_name": "o~*",
+   "release_type": "Single",
+   "release_date": "2026-12-03",
+   "release_url": "https://music.amazon.com.au/albums/B0HRTLRBSZ",
+   "detected_at": "2026-12-02T13:03:29+00:00"
+  },
   "B0HRTTYBGB": {
    "artist_id": "B088JH25Z3",
    "artist_name": "Hashimero",
@@ -47715,6 +47724,15 @@
    "release_date": "2026-11-29",
    "release_url": "https://music.amazon.com.au/albums/B0HTB5ZKZP",
    "detected_at": "2026-11-30T07:03:23+00:00"
+  },
+  "B0HTJZR425": {
+   "artist_id": "B0HCZK2XWT",
+   "artist_name": "YuukiSakuna",
+   "release_name": "Apicchaumon",
+   "release_type": "Single",
+   "release_date": "2026-12-03",
+   "release_url": "https://music.amazon.com.au/albums/B0HTJZR425",
+   "detected_at": "2026-12-02T13:03:29+00:00"
   }
  },
  "meta": {
