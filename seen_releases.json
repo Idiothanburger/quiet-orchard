@@ -47140,6 +47140,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HQNQQL9R",
    "detected_at": "2026-11-13T13:03:24+00:00"
   },
+  "B0HQNVRFJW": {
+   "artist_id": "B09H2NN89J",
+   "artist_name": "purini, Reno, Picco & Mi7s3 [feat. Hatsune Miku & Megurine Luka]",
+   "release_name": "Hyperlink",
+   "release_type": "Single",
+   "release_date": "2026-12-04",
+   "release_url": "https://music.amazon.com.au/albums/B0HQNVRFJW",
+   "detected_at": "2026-12-03T13:03:32+00:00"
+  },
   "B0HQP491KJ": {
    "artist_id": "B07L9M76RN",
    "artist_name": "AZKi",
@@ -47337,6 +47346,15 @@
    "release_date": "2026-10-25",
    "release_url": "https://music.amazon.com.au/albums/B0HRFBVR2Q",
    "detected_at": "2026-11-12T13:03:27+00:00"
+  },
+  "B0HRFJDZFV": {
+   "artist_id": "B003RRA7EW",
+   "artist_name": "nite pianos, De De Mouse & KOHEI YOSHII",
+   "release_name": "Yesterday's Candy",
+   "release_type": "Single",
+   "release_date": "2026-12-04",
+   "release_url": "https://music.amazon.com.au/albums/B0HRFJDZFV",
+   "detected_at": "2026-12-03T13:03:32+00:00"
   },
   "B0HRFPR4GR": {
    "artist_id": "B07NCW5HWX",
@@ -47653,6 +47671,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HSCNNQR6",
    "detected_at": "2026-11-27T13:03:27+00:00"
   },
+  "B0HSRJTM87": {
+   "artist_id": "B003RRA7EW",
+   "artist_name": "Ma’Scar’Piece, De De Mouse & DENONBU",
+   "release_name": "More Than Light Speed!",
+   "release_type": "Single",
+   "release_date": "2026-12-04",
+   "release_url": "https://music.amazon.com.au/albums/B0HSRJTM87",
+   "detected_at": "2026-12-03T13:03:31+00:00"
+  },
   "B0HSS2M1YJ": {
    "artist_id": "B079R8VX42",
    "artist_name": "Konomi Suzuki & VISUAL ARTS / Key",
@@ -47716,6 +47743,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HT65X1MT",
    "detected_at": "2026-11-28T13:03:27+00:00"
   },
+  "B0HT6SHZ91": {
+   "artist_id": "B006I0I7FQ",
+   "artist_name": "t+pazolite",
+   "release_name": "overactivation",
+   "release_type": "Single",
+   "release_date": "2026-12-04",
+   "release_url": "https://music.amazon.com.au/albums/B0HT6SHZ91",
+   "detected_at": "2026-12-03T13:03:32+00:00"
+  },
   "B0HT8PGN5H": {
    "artist_id": "B085WK674P",
    "artist_name": "Chinozo",
@@ -47760,6 +47796,15 @@
    "release_date": "2026-12-02",
    "release_url": "https://music.amazon.com.au/albums/B0HTL5KLYZ",
    "detected_at": "2026-12-02T18:16:12+00:00"
+  },
+  "B0HTPP9S76": {
+   "artist_id": "B083RWV5G2",
+   "artist_name": "Iyowa",
+   "release_name": "Peace",
+   "release_type": "Single",
+   "release_date": "2026-12-04",
+   "release_url": "https://music.amazon.com.au/albums/B0HTPP9S76",
+   "detected_at": "2026-12-03T13:03:31+00:00"
   }
  },
  "meta": {
