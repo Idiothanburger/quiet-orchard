@@ -473,6 +473,10 @@
    "name": "Natsuyama Yotsugi [feat. Hatsune Miku]",
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
+  "B07MT972TP": {
+   "name": "Minami",
+   "baselined_at": "2026-12-03T17:33:19+00:00"
+  },
   "B07MX1D12F": {
    "name": "Login Records",
    "baselined_at": "2026-10-03T03:54:15+00:00"
@@ -2185,6 +2189,15 @@
    "release_url": "https://music.amazon.com.au/albums/B08B3YJTXR",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B08B8VTVW1": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami",
+   "release_name": "Ame Wo Matsu",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B08B8VTVW1",
+   "detected_at": "2026-12-03T17:33:19+00:00"
+  },
   "B08BYKFF47": {
    "artist_id": "B07HNTJKVN",
    "artist_name": "Imy",
@@ -3165,6 +3178,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B098PKTLNQ",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B098SY7ZDG": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami",
+   "release_name": "DROP",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B098SY7ZDG",
+   "detected_at": "2026-12-03T17:33:19+00:00"
   },
   "B098WXVH9L": {
    "artist_id": "B0074ZC6BU",
@@ -6694,6 +6716,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0BKZQ5WB4",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0BL3G7BBH": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami",
+   "release_name": "GOOD LUCKER",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0BL3G7BBH",
+   "detected_at": "2026-12-03T17:33:19+00:00"
+  },
   "B0BL429K9C": {
    "artist_id": "B0BFWXL2XZ",
    "artist_name": "kessoku band",
@@ -6873,6 +6904,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0BLYSQ24N",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0BMFSNJB1": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami & Ohashi Chippoke",
+   "release_name": "Suisei × Konyawa Boogie Back nice vocal meets Yuri on ICE",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0BMFSNJB1",
+   "detected_at": "2026-12-03T17:33:19+00:00"
   },
   "B0BMJXTLWN": {
    "artist_id": "B01N2PLS6Q",
@@ -7765,6 +7805,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0BS3YY3QT",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0BS42X6HG": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami",
+   "release_name": "RUDE LOSE DANCE",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0BS42X6HG",
+   "detected_at": "2026-12-03T17:33:19+00:00"
+  },
   "B0BS4BW66L": {
    "artist_id": "B07S7BMKSZ",
    "artist_name": "QUEEN BEE",
@@ -8250,6 +8299,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0BXKNN4VZ",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0BXLBSP1F": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami",
+   "release_name": "LOSE LOOSE Day",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0BXLBSP1F",
+   "detected_at": "2026-12-03T17:33:19+00:00"
   },
   "B0BXLHW9KT": {
    "artist_id": "B08WRC2XQ2",
@@ -13282,6 +13340,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0CS5NC1SF",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0CS5Z38KF": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami",
+   "release_name": "Kawakiwoameku",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0CS5Z38KF",
+   "detected_at": "2026-12-03T17:33:19+00:00"
+  },
   "B0CSG12JV9": {
    "artist_id": "B0DSH73W9Q",
    "artist_name": "NEEDY GIRL OVERDOSE, Kotoko & Aiobahn +81",
@@ -15658,6 +15725,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0D32J4CJJ",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0D32K76PW": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Hatsuboshi Gakuen & Minami",
+   "release_name": "Luna say maybe",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0D32K76PW",
+   "detected_at": "2026-12-03T17:33:19+00:00"
+  },
   "B0D32K7VMJ": {
    "artist_id": "B08J7KYS32",
    "artist_name": "阿修",
@@ -16242,6 +16318,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0D5XTY47N",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0D5YR6942": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami",
+   "release_name": "Good Morning",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0D5YR6942",
+   "detected_at": "2026-12-03T17:33:19+00:00"
   },
   "B0D6356Q3T": {
    "artist_id": "B0876LTRD1",
@@ -20463,6 +20548,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0DP2GM1C8",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0DP2HY258": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami",
+   "release_name": "Underwater Reflection",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0DP2HY258",
+   "detected_at": "2026-12-03T17:33:19+00:00"
   },
   "B0DP36G1T9": {
    "artist_id": "B009M5A5FY",
@@ -31471,6 +31565,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0FY5N931Z",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0FY6W4KCF": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami",
+   "release_name": "Kissing the machine",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0FY6W4KCF",
+   "detected_at": "2026-12-03T17:33:19+00:00"
+  },
   "B0FY73633T": {
    "artist_id": "B0DQS9W1GN",
    "artist_name": "ORCHERIA & Princession Orchestra",
@@ -40173,6 +40276,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0H5JDGBFM",
    "detected_at": "2026-10-18T11:03:18+00:00"
+  },
+  "B0H5KC87QY": {
+   "artist_id": "B07MT972TP",
+   "artist_name": "Minami",
+   "release_name": "The Lost Seasons",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0H5KC87QY",
+   "detected_at": "2026-12-03T17:33:19+00:00"
   },
   "B0H5KH6LQY": {
    "artist_id": "B0D6HJZM97",
