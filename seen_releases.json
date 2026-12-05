@@ -47962,6 +47962,15 @@
    "release_date": "2026-12-04",
    "release_url": "https://music.amazon.com.au/albums/B0HTSCYM93",
    "detected_at": "2026-12-04T01:17:11+00:00"
+  },
+  "B0HTYX4KKM": {
+   "artist_id": "B07RZWNJVK",
+   "artist_name": "Ray_Oh",
+   "release_name": "EYE",
+   "release_type": "EP",
+   "release_date": "2026-10-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HTYX4KKM",
+   "detected_at": "2026-12-05T11:33:15+00:00"
   }
  },
  "meta": {
