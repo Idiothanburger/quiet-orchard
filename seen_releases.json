@@ -47971,6 +47971,15 @@
    "release_date": "2026-10-25",
    "release_url": "https://music.amazon.com.au/albums/B0HTYX4KKM",
    "detected_at": "2026-12-05T11:33:15+00:00"
+  },
+  "B0HV3SDK78": {
+   "artist_id": "B09D3BKZSF",
+   "artist_name": "Ookami Mio",
+   "release_name": "gravel of light",
+   "release_type": "Single",
+   "release_date": "2026-12-08",
+   "release_url": "https://music.amazon.com.au/albums/B0HV3SDK78",
+   "detected_at": "2026-12-07T15:03:25+00:00"
   }
  },
  "meta": {
