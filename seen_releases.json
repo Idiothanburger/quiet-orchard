@@ -13,6 +13,10 @@
    "name": "Choko",
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
+  "B000QKLJUY": {
+   "name": "Uru",
+   "baselined_at": "2026-12-09T19:33:19+00:00"
+  },
   "B000QKOI8E": {
    "name": "Mili",
    "baselined_at": "2026-10-03T03:54:15+00:00"
@@ -288,6 +292,10 @@
   "B0171RLX50": {
    "name": "BAND-MAID",
    "baselined_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B018IA0FLW": {
+   "name": "Inori Minase",
+   "baselined_at": "2026-12-09T19:33:19+00:00"
   },
   "B01CQFU6QY": {
    "name": "DYES IWASAKI",
@@ -3107,6 +3115,15 @@
    "release_url": "https://music.amazon.com.au/albums/B096Y65ZRL",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B097DM66P9": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "HELLO HORIZON",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B097DM66P9",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B097F1WL3Z": {
    "artist_id": "B06XX4X6S9",
    "artist_name": "TAKU INOUE & Hoshimachi Suisei",
@@ -3196,6 +3213,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B098WXVH9L",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0993DKWV2": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "HELLO HORIZON",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0993DKWV2",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B099DWJ7TX": {
    "artist_id": "B001N7CZ4I",
@@ -4177,6 +4203,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B09NPPQ1Z3",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B09NQ4QL4C": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "REAL-EYES",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B09NQ4QL4C",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B09NZYTQYN": {
    "artist_id": "B00R7KHIQA",
@@ -5464,6 +5499,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0B4VF5TDT",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0B4VXTWSV": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "glow",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0B4VXTWSV",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0B4WC2Y87": {
    "artist_id": "B003U3JA0K",
@@ -8741,6 +8785,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0BZV76N6H",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0BZVXB3VQ": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "IOLITE",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0BZVXB3VQ",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0BZVZ95GR": {
    "artist_id": "B08D779KJZ",
    "artist_name": "Hoshimachi Suisei",
@@ -9550,6 +9603,33 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0C691G6WZ",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0C69DDGBK": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Furiko - From THE FIRST TAKE",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0C69DDGBK",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
+  "B0C69DXXHD": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Soreo Aito Yobunara - From THE FIRST TAKE",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0C69DXXHD",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
+  "B0C69GQL4L": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Kokoroe / Kamihitoe",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0C69GQL4L",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0C6B75564": {
    "artist_id": "B00V07MXZC",
@@ -10892,6 +10972,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0CGCCQN1C",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0CGDRZFB6": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "SCRAP ART",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0CGDRZFB6",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0CGF4XX18": {
    "artist_id": "B0848F4LPN",
    "artist_name": "tsumiki & DREAMERS",
@@ -12125,6 +12214,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0CMPWB2C6",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0CMQ6ZTZ1": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Kimino Shiawasewo",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0CMQ6ZTZ1",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0CMT759F3": {
    "artist_id": "B0C77VFRP3",
    "artist_name": "Miyamori Bungaku [feat. Hatsune Miku]",
@@ -13160,6 +13258,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0CQYWGNLP",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0CQZ42RR1": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Ambivalent",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0CQZ42RR1",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0CQZ5QXY6": {
    "artist_id": "B09LV8P5JK",
    "artist_name": "Shiyui",
@@ -13573,6 +13680,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0CTKCNPDF",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0CTMHH42G": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Ambivalent",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0CTMHH42G",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0CTMKTVW7": {
    "artist_id": "B0BQJHFW4D",
@@ -16049,6 +16165,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0D4LLDLWW",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0D4LXRB1S": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Kanade",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0D4LXRB1S",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0D4M2HGJP": {
    "artist_id": "B07TRM5129",
    "artist_name": "Takenoko boy",
@@ -17488,6 +17613,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0DB1F892Y",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0DB1KXXMS": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "heart bookmark",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0DB1KXXMS",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0DB1ML69T": {
    "artist_id": "B0171RLX50",
@@ -21161,6 +21295,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0DQSH27RG",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0DQSKN1Y7": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Inori Minase 1st LIVE Ready Steady Go!",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0DQSKN1Y7",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0DQT7GNFM": {
    "artist_id": "B0CMT4LHSW",
    "artist_name": "ienu [feat. Kasane Teto]",
@@ -22015,6 +22158,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0DVBN5HYW",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0DVBY2L2Y": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Inori Minase LIVE TOUR 2018 BLUE COMPASS",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0DVBY2L2Y",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0DVBY4ZKZ": {
    "artist_id": "B00GR0FFO8",
@@ -23141,6 +23293,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0DZ6XZLMG",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0DZBSXY2Q": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Inori Minase LIVE TOUR 2019 Catch the Rainbow!",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0DZBSXY2Q",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0DZC2L4Z6": {
    "artist_id": "B07L2VDXVK",
    "artist_name": "melctose, Parast! & Ichinose LUPO",
@@ -23257,6 +23418,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0DZNNDWBF",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0DZP3PD1G": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "HARU Destiny",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0DZP3PD1G",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0DZP9Z9GW": {
    "artist_id": "B077V6VYV4",
@@ -23663,6 +23833,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0F1YDZVWQ",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0F1ZFHHRM": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Filament",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0F1ZFHHRM",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0F21YR957": {
    "artist_id": "B09BHY7W6L",
    "artist_name": "kurousagi",
@@ -23779,6 +23958,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0F2F68CRS",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0F2FXN3W4": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Inori Minase 5th ANNIVERSARY LIVE Starry Wishes",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0F2FXN3W4",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0F2GB189B": {
    "artist_id": "B0DQS9W1GN",
@@ -24589,6 +24777,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0F5DFLG2G",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0F5GPF13M": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Inori Minase LIVE TOUR 2021 HELLO HORIZON",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0F5GPF13M",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0F5GT5GZ3": {
    "artist_id": "B09VKM8RW4",
@@ -25408,6 +25605,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0F99PM9F6",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0F9F5CH72": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Inori Minase LIVE TOUR 2022 glow",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0F9F5CH72",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0F9FTSD9R": {
    "artist_id": "B0BB1P1P8L",
@@ -26642,6 +26848,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0FFH4D245",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0FFHCPYH3": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Inori Minase LIVE TOUR 2023 SCRAP ART",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0FFHCPYH3",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0FFHKPGR8": {
    "artist_id": "B096FR26FS",
    "artist_name": "V.W.P",
@@ -26704,6 +26919,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0FFN3S27X",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0FFN94ZVY": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Never ends",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0FFN94ZVY",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0FFNCBPPW": {
    "artist_id": "B07F67W2NC",
@@ -27659,6 +27883,24 @@
    "release_url": "https://music.amazon.com.au/albums/B0FJXCHQ7Y",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0FJXGCM1H": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Tegami",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0FJXGCM1H",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
+  "B0FJXKW2KT": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Inori Minase LIVE TOUR 2024 heart bookmark",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0FJXKW2KT",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0FJY3C47X": {
    "artist_id": "B0CR5MBD2Y",
    "artist_name": "Kotono",
@@ -27829,6 +28071,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0FKMT6ZXM",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0FKN212PP": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Turquoise",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0FKN212PP",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0FKNH8B4K": {
    "artist_id": "B00S8GE5H2",
@@ -28126,6 +28377,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0FM329QKN",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0FM3NT212": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Never ends / Tegami",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0FM3NT212",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0FM4CFK2J": {
    "artist_id": "B01N10T417",
@@ -28567,6 +28827,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0FNC73461",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0FNCGLRC9": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Travel Record",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0FNCGLRC9",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0FNCYHCFV": {
    "artist_id": "B0DGSJN4HZ",
@@ -30548,6 +30817,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0FTFP1NNN",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0FTGD9VXC": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Platform",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0FTGD9VXC",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0FTGDVK7G": {
    "artist_id": "B0BQJHFW4D",
    "artist_name": "otoha",
@@ -32177,6 +32455,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0G1YJSC37",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0G1Z2D5TX": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Platform",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0G1Z2D5TX",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0G1ZDVKXQ": {
    "artist_id": "B09FY8TZGZ",
    "artist_name": "UshioReira",
@@ -32401,6 +32688,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0G33P6YVY",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0G34FH6NZ": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase, Satoru Kousaki & オリバー・グッド",
+   "release_name": "阿波連さんははかれない オリジナルサウンドトラック",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0G34FH6NZ",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0G378C7Y8": {
    "artist_id": "B006WV7N2O",
@@ -33968,6 +34264,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0GF2KS93Z",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0GF63KFNY": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "By Your Side in Moonlight",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0GF63KFNY",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0GF6NYPN3": {
    "artist_id": "B01NBKU3CG",
    "artist_name": "Omoinotake",
@@ -34760,6 +35065,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0GJ54X23R",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B0GJ5C3XZQ": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Kyou To Iu Hio",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0GJ5C3XZQ",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0GJ61QF68": {
    "artist_id": "B083RWV5G2",
    "artist_name": "Hatsuboshi Gakuen, Iyowa, China Kuramoto & Hiro Shinosawa",
@@ -35119,6 +35433,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0GKZRDLLL",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0GL1HLWNX": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "tone (Special Edition)",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0GL1HLWNX",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0GL2DSL7Z": {
    "artist_id": "B0DGSJN4HZ",
@@ -36028,6 +36351,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0GQ45FVKV",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0GQ7YPSVC": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Inori Minase 10th ANNIVERSARY LIVE TOUR Travel Record",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0GQ7YPSVC",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0GQ7YV4G7": {
    "artist_id": "B0DQS9W1GN",
@@ -38458,6 +38790,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0GYPTR8QC",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0GYRHC1JQ": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "SASURAINO UTA",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0GYRHC1JQ",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0GYRYWZWB": {
    "artist_id": "B00KGJ9REK",
@@ -41257,6 +41598,15 @@
    "release_date": "",
    "release_url": "https://music.amazon.com.au/albums/B0H83KYG5Q",
    "detected_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0H83W2R7Q": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "Summer Challenger",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0H83W2R7Q",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0H83WMD3J": {
    "artist_id": "B01N14ILB3",
@@ -45551,6 +45901,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HM69484V",
    "detected_at": "2026-10-15T13:03:24+00:00"
   },
+  "B0HM6RQCRX": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Sorenanoni",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0HM6RQCRX",
+   "detected_at": "2026-12-09T19:33:19+00:00"
+  },
   "B0HM7PVSLT": {
    "artist_id": "B006I0I7FQ",
    "artist_name": "t+pazolite & Frog96 [feat. Yuka Nagase]",
@@ -47899,6 +48258,15 @@
    "release_date": "2026-12-09",
    "release_url": "https://music.amazon.com.au/albums/B0HSXG5J27",
    "detected_at": "2026-12-08T13:03:27+00:00"
+  },
+  "B0HSXGXJQW": {
+   "artist_id": "B000QKLJUY",
+   "artist_name": "Uru",
+   "release_name": "Sorenanoni",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0HSXGXJQW",
+   "detected_at": "2026-12-09T19:33:19+00:00"
   },
   "B0HSY1LZW2": {
    "artist_id": "B0791BHHF7",
