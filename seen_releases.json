@@ -47593,6 +47593,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HQNDG94J",
    "detected_at": "2026-11-19T13:03:28+00:00"
   },
+  "B0HQNGBWV4": {
+   "artist_id": "B09H2NN89J",
+   "artist_name": "Mi7s3, Reno, Picco & purini [feat. Kagamine Rin & Kagamine Len]",
+   "release_name": "pass it",
+   "release_type": "Single",
+   "release_date": "2026-12-11",
+   "release_url": "https://music.amazon.com.au/albums/B0HQNGBWV4",
+   "detected_at": "2026-12-10T13:03:34+00:00"
+  },
   "B0HQNH31WF": {
    "artist_id": "B00S8GE5H2",
    "artist_name": "RiraN [feat. まるもこ]",
@@ -48285,6 +48294,24 @@
    "release_date": "2026-12-09",
    "release_url": "https://music.amazon.com.au/albums/B0HT2PYNF4",
    "detected_at": "2026-12-08T13:03:28+00:00"
+  },
+  "B0HT2W1XY9": {
+   "artist_id": "B0B3J1PX28",
+   "artist_name": "vai5000, Picco & Kairui",
+   "release_name": "ineedu",
+   "release_type": "Single",
+   "release_date": "2026-12-11",
+   "release_url": "https://music.amazon.com.au/albums/B0HT2W1XY9",
+   "detected_at": "2026-12-10T13:03:35+00:00"
+  },
+  "B0HT3J6VQC": {
+   "artist_id": "B0038QOFE0",
+   "artist_name": "TeddyLoid",
+   "release_name": "Dance Robot Dance（TeddyLoid Remix）",
+   "release_type": "Single",
+   "release_date": "2026-12-11",
+   "release_url": "https://music.amazon.com.au/albums/B0HT3J6VQC",
+   "detected_at": "2026-12-10T13:03:34+00:00"
   },
   "B0HT3N1NT5": {
    "artist_id": "B010GLNU3G",
