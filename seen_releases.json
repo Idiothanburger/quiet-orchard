@@ -48412,6 +48412,24 @@
    "release_url": "https://music.amazon.com.au/albums/B0HTBVDS9B",
    "detected_at": "2026-12-08T13:03:26+00:00"
   },
+  "B0HTDBFTX6": {
+   "artist_id": "B011IGR5Q6",
+   "artist_name": "Hachiouji P",
+   "release_name": "Yadorigi（Hachioji P Remix）",
+   "release_type": "Single",
+   "release_date": "2026-12-12",
+   "release_url": "https://music.amazon.com.au/albums/B0HTDBFTX6",
+   "detected_at": "2026-12-11T13:03:28+00:00"
+  },
+  "B0HTDWH6HD": {
+   "artist_id": "B01NBMK9RV",
+   "artist_name": "Room97",
+   "release_name": "Dogwood (2026 Remastered)",
+   "release_type": "Single",
+   "release_date": "2026-12-12",
+   "release_url": "https://music.amazon.com.au/albums/B0HTDWH6HD",
+   "detected_at": "2026-12-11T13:03:28+00:00"
+  },
   "B0HTJVF2S7": {
    "artist_id": "B0821MVFBX",
    "artist_name": "Lilas",
@@ -48510,6 +48528,15 @@
    "release_date": "2026-12-08",
    "release_url": "https://music.amazon.com.au/albums/B0HV9QS7XY",
    "detected_at": "2026-12-08T17:33:18+00:00"
+  },
+  "B0HVFPGF28": {
+   "artist_id": "B09978VB19",
+   "artist_name": "nyamura",
+   "release_name": "Another Seraph (Bonus Track)",
+   "release_type": "Single",
+   "release_date": "2026-12-12",
+   "release_url": "https://music.amazon.com.au/albums/B0HVFPGF28",
+   "detected_at": "2026-12-11T13:03:28+00:00"
   }
  },
  "meta": {
