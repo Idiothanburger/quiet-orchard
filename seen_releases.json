@@ -48502,6 +48502,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HTYX4KKM",
    "detected_at": "2026-12-05T11:33:15+00:00"
   },
+  "B0HV3RXJBL": {
+   "artist_id": "B001NS7E98",
+   "artist_name": "MIYAVI",
+   "release_name": "Break Free",
+   "release_type": "Single",
+   "release_date": "2026-12-14",
+   "release_url": "https://music.amazon.com.au/albums/B0HV3RXJBL",
+   "detected_at": "2026-12-13T13:03:30+00:00"
+  },
   "B0HV3SDK78": {
    "artist_id": "B09D3BKZSF",
    "artist_name": "Ookami Mio",
@@ -48510,6 +48519,15 @@
    "release_date": "2026-12-08",
    "release_url": "https://music.amazon.com.au/albums/B0HV3SDK78",
    "detected_at": "2026-12-07T15:03:25+00:00"
+  },
+  "B0HV41QSM4": {
+   "artist_id": "B00E48Z96Y",
+   "artist_name": "Kenshi Yonezu",
+   "release_name": "Harugatomori - When Spring Glows",
+   "release_type": "Single",
+   "release_date": "2026-12-14",
+   "release_url": "https://music.amazon.com.au/albums/B0HV41QSM4",
+   "detected_at": "2026-12-13T13:03:29+00:00"
   },
   "B0HV5W18K7": {
    "artist_id": "B0B4J5KGHL",
