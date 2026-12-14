@@ -48582,6 +48582,15 @@
    "release_date": "2026-12-12",
    "release_url": "https://music.amazon.com.au/albums/B0HVFPGF28",
    "detected_at": "2026-12-11T13:03:28+00:00"
+  },
+  "B0HVM97P8H": {
+   "artist_id": "B0048CEETO",
+   "artist_name": "SWN Records, Oster Project & Kanata.N",
+   "release_name": "ミテミテ",
+   "release_type": "Single",
+   "release_date": "2026-12-01",
+   "release_url": "https://music.amazon.com.au/albums/B0HVM97P8H",
+   "detected_at": "2026-12-14T08:33:20+00:00"
   }
  },
  "meta": {
