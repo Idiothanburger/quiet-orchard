@@ -2683,6 +2683,15 @@
    "release_url": "https://music.amazon.com.au/albums/B08WX3XJW1",
    "detected_at": "2026-10-03T03:54:15+00:00"
   },
+  "B08WX6TJVV": {
+   "artist_id": "B08WRC2XQ2",
+   "artist_name": "Sharou",
+   "release_name": "noraneko wa uchu o mezashita",
+   "release_type": "Single",
+   "release_date": "2021-02-19",
+   "release_url": "https://music.amazon.com.au/albums/B08WX6TJVV",
+   "detected_at": "2026-12-14T05:33:25+00:00"
+  },
   "B08X3F3C3Y": {
    "artist_id": "B08WRC2XQ2",
    "artist_name": "Sharou",
