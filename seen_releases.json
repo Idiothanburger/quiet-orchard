@@ -48726,6 +48726,24 @@
    "release_date": "2026-12-16",
    "release_url": "https://music.amazon.com.au/albums/B0HW713GF3",
    "detected_at": "2026-12-15T13:03:41+00:00"
+  },
+  "B0HWF1VKXR": {
+   "artist_id": "B08MFFC9WN",
+   "artist_name": "Aoide, Hatsune Miku, r-906 & SHEENO MIRIN",
+   "release_name": "Ubiquitous",
+   "release_type": "Single",
+   "release_date": "2026-12-14",
+   "release_url": "https://music.amazon.com.au/albums/B0HWF1VKXR",
+   "detected_at": "2026-12-16T10:03:31+00:00"
+  },
+  "B0HWF26G1G": {
+   "artist_id": "B010GLNU3G",
+   "artist_name": "Aoide, Hatsune Miku & Yunosuke",
+   "release_name": "Dorsal Light Response",
+   "release_type": "Single",
+   "release_date": "2026-12-14",
+   "release_url": "https://music.amazon.com.au/albums/B0HWF26G1G",
+   "detected_at": "2026-12-16T10:03:30+00:00"
   }
  },
  "meta": {
