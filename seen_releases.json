@@ -78,7 +78,7 @@
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
   "B003RRA7EW": {
-   "name": "De De Mouse",
+   "name": "Wisperwave, De De Mouse & Lonely Girl",
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
   "B003S99IVM": {
@@ -270,7 +270,7 @@
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
   "B00S8GE5H2": {
-   "name": "RiraN [feat. Negoto Bunnyla]",
+   "name": "RiraN [feat. 音琴兎愛]",
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
   "B00V07MXZC": {
@@ -48259,6 +48259,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HSRJTM87",
    "detected_at": "2026-12-03T13:03:31+00:00"
   },
+  "B0HSRQMW4B": {
+   "artist_id": "B09JKS9Z2Z",
+   "artist_name": "Narase",
+   "release_name": "夢現境界線",
+   "release_type": "Single",
+   "release_date": "2026-12-18",
+   "release_url": "https://music.amazon.com.au/albums/B0HSRQMW4B",
+   "detected_at": "2026-12-17T13:03:30+00:00"
+  },
   "B0HSS2M1YJ": {
    "artist_id": "B079R8VX42",
    "artist_name": "Konomi Suzuki & VISUAL ARTS / Key",
@@ -48267,6 +48276,15 @@
    "release_date": "2026-11-28",
    "release_url": "https://music.amazon.com.au/albums/B0HSS2M1YJ",
    "detected_at": "2026-11-28T13:03:27+00:00"
+  },
+  "B0HSTVJKNR": {
+   "artist_id": "B003RRA7EW",
+   "artist_name": "Wisperwave, De De Mouse & Lonely Girl",
+   "release_name": "Time alone",
+   "release_type": "Single",
+   "release_date": "2026-12-18",
+   "release_url": "https://music.amazon.com.au/albums/B0HSTVJKNR",
+   "detected_at": "2026-12-17T13:03:32+00:00"
   },
   "B0HSTYZKYL": {
    "artist_id": "B09NVS6ZJL",
@@ -48511,6 +48529,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HTDBFTX6",
    "detected_at": "2026-12-11T13:03:28+00:00"
   },
+  "B0HTDRSCGJ": {
+   "artist_id": "B08256T362",
+   "artist_name": "Leona Shishigami",
+   "release_name": "History:A",
+   "release_type": "Album",
+   "release_date": "2026-12-18",
+   "release_url": "https://music.amazon.com.au/albums/B0HTDRSCGJ",
+   "detected_at": "2026-12-17T13:03:29+00:00"
+  },
   "B0HTDWH6HD": {
    "artist_id": "B01NBMK9RV",
    "artist_name": "Room97",
@@ -48628,6 +48655,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HV3BXGK8",
    "detected_at": "2026-12-15T13:03:41+00:00"
   },
+  "B0HV3PQ2TW": {
+   "artist_id": "B0BRZ7Q4J1",
+   "artist_name": "Mellowcle [feat. Megurine Luka & Meiko]",
+   "release_name": "CALLING!!",
+   "release_type": "Single",
+   "release_date": "2026-12-18",
+   "release_url": "https://music.amazon.com.au/albums/B0HV3PQ2TW",
+   "detected_at": "2026-12-17T13:03:30+00:00"
+  },
   "B0HV3RXJBL": {
    "artist_id": "B001NS7E98",
    "artist_name": "MIYAVI",
@@ -48654,6 +48690,15 @@
    "release_date": "2026-12-14",
    "release_url": "https://music.amazon.com.au/albums/B0HV41QSM4",
    "detected_at": "2026-12-13T13:03:29+00:00"
+  },
+  "B0HV4GHQW5": {
+   "artist_id": "B00S8GE5H2",
+   "artist_name": "RiraN [feat. 音琴兎愛]",
+   "release_name": "Last Judgement",
+   "release_type": "Single",
+   "release_date": "2026-12-18",
+   "release_url": "https://music.amazon.com.au/albums/B0HV4GHQW5",
+   "detected_at": "2026-12-17T13:03:30+00:00"
   },
   "B0HV5W18K7": {
    "artist_id": "B0B4J5KGHL",
@@ -48735,6 +48780,15 @@
    "release_date": "2026-12-16",
    "release_url": "https://music.amazon.com.au/albums/B0HW713GF3",
    "detected_at": "2026-12-15T13:03:41+00:00"
+  },
+  "B0HW747SN6": {
+   "artist_id": "B000QKOI8E",
+   "artist_name": "Mili",
+   "release_name": "Lilith",
+   "release_type": "Single",
+   "release_date": "2026-12-18",
+   "release_url": "https://music.amazon.com.au/albums/B0HW747SN6",
+   "detected_at": "2026-12-17T13:03:30+00:00"
   },
   "B0HWDYTT2Q": {
    "artist_id": "B09QCT6L5G",
