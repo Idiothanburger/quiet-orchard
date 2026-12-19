@@ -48915,6 +48915,15 @@
    "release_date": "2026-10-25",
    "release_url": "https://music.amazon.com.au/albums/B0HWN7YG7W",
    "detected_at": "2026-12-19T13:03:32+00:00"
+  },
+  "B0HWYD4CY2": {
+   "artist_id": "B07ZLRW352",
+   "artist_name": "Yomii",
+   "release_name": "Kasane Concerto No.02 \"KAKUMEI\"",
+   "release_type": "Single",
+   "release_date": "2026-12-20",
+   "release_url": "https://music.amazon.com.au/albums/B0HWYD4CY2",
+   "detected_at": "2026-12-19T14:33:29+00:00"
   }
  },
  "meta": {
