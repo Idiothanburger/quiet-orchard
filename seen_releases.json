@@ -998,7 +998,7 @@
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
   "B0C77VFRP3": {
-   "name": "Miyamori Bungaku",
+   "name": "Miyamori Bungaku [feat. Hatsune Miku]",
    "baselined_at": "2026-10-03T03:54:15+00:00"
   },
   "B0C7MSFG66": {
@@ -47440,6 +47440,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HQC2RRGF",
    "detected_at": "2026-11-19T13:03:28+00:00"
   },
+  "B0HQC3Q8YJ": {
+   "artist_id": "B0C77VFRP3",
+   "artist_name": "Miyamori Bungaku [feat. Hatsune Miku]",
+   "release_name": "Dancer in the Bunny",
+   "release_type": "Single",
+   "release_date": "2026-12-20",
+   "release_url": "https://music.amazon.com.au/albums/B0HQC3Q8YJ",
+   "detected_at": "2026-12-19T13:03:33+00:00"
+  },
   "B0HQC6K8X3": {
    "artist_id": "B092QBYL1T",
    "artist_name": "Adeliae [feat. Kagamine Rin & Kagamine Len]",
@@ -48772,6 +48781,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HVT8C3K3",
    "detected_at": "2026-12-14T13:03:34+00:00"
   },
+  "B0HVWTK93D": {
+   "artist_id": "B0BY6KKZZX",
+   "artist_name": "MAMEKAKAO [feat. Hatsune Miku]",
+   "release_name": "Lollipops Forever Dream of Adolescence (feat. HATSUNE MIKU)",
+   "release_type": "Single",
+   "release_date": "2026-12-20",
+   "release_url": "https://music.amazon.com.au/albums/B0HVWTK93D",
+   "detected_at": "2026-12-19T13:03:32+00:00"
+  },
   "B0HVZWGP1V": {
    "artist_id": "B074KHBGRY",
    "artist_name": "pinata [feat. Kasane Teto]",
@@ -48870,6 +48888,33 @@
    "release_date": "2026-12-18",
    "release_url": "https://music.amazon.com.au/albums/B0HWL8F6MJ",
    "detected_at": "2026-12-17T14:33:28+00:00"
+  },
+  "B0HWMS3JQ6": {
+   "artist_id": "B0CXCXJ9WS",
+   "artist_name": "Akki",
+   "release_name": "Sweet Home Princess - World's End, Word's End",
+   "release_type": "Single",
+   "release_date": "2026-10-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HWMS3JQ6",
+   "detected_at": "2026-12-19T13:03:32+00:00"
+  },
+  "B0HWMXF1KR": {
+   "artist_id": "B0CXCXJ9WS",
+   "artist_name": "Akki",
+   "release_name": "Goodbye Calligraphy - World's End, Word's End",
+   "release_type": "Single",
+   "release_date": "2026-10-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HWMXF1KR",
+   "detected_at": "2026-12-19T13:03:32+00:00"
+  },
+  "B0HWN7YG7W": {
+   "artist_id": "B0CXCXJ9WS",
+   "artist_name": "Akki",
+   "release_name": "Veil - World's End, Word's End",
+   "release_type": "Single",
+   "release_date": "2026-10-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HWN7YG7W",
+   "detected_at": "2026-12-19T13:03:32+00:00"
   }
  },
  "meta": {
