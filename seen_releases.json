@@ -48933,6 +48933,24 @@
    "release_date": "2026-12-20",
    "release_url": "https://music.amazon.com.au/albums/B0HWYD4CY2",
    "detected_at": "2026-12-19T14:33:29+00:00"
+  },
+  "B0HX3KKSS4": {
+   "artist_id": "B0D6HJZM97",
+   "artist_name": "Wuthering Waves",
+   "release_name": "APPETITE (Original Game Soundtrack)",
+   "release_type": "EP",
+   "release_date": "2026-12-21",
+   "release_url": "https://music.amazon.com.au/albums/B0HX3KKSS4",
+   "detected_at": "2026-12-21T09:03:31+00:00"
+  },
+  "B0HX3W28ND": {
+   "artist_id": "B07LH5B3G1",
+   "artist_name": "HOYO-MiX",
+   "release_name": "Petit Planet - A Day: Time-of-Day Soundtrack",
+   "release_type": "Album",
+   "release_date": "2026-12-19",
+   "release_url": "https://music.amazon.com.au/albums/B0HX3W28ND",
+   "detected_at": "2026-12-21T09:03:31+00:00"
   }
  },
  "meta": {
