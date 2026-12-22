@@ -48951,6 +48951,15 @@
    "release_date": "2026-12-19",
    "release_url": "https://music.amazon.com.au/albums/B0HX3W28ND",
    "detected_at": "2026-12-21T09:03:31+00:00"
+  },
+  "B0HX8VH6FV": {
+   "artist_id": "B0D6HJZM97",
+   "artist_name": "Wuthering Waves",
+   "release_name": "Rustbound Trail, Westbound (Original Game Soundtrack)",
+   "release_type": "Album",
+   "release_date": "2026-12-22",
+   "release_url": "https://music.amazon.com.au/albums/B0HX8VH6FV",
+   "detected_at": "2026-12-22T09:03:34+00:00"
   }
  },
  "meta": {
