@@ -49140,6 +49140,15 @@
    "release_date": "2026-12-24",
    "release_url": "https://music.amazon.com.au/albums/B0HXL2JMC5",
    "detected_at": "2026-12-24T05:03:41+00:00"
+  },
+  "B0HXLZPWF1": {
+   "artist_id": "B0GXC75R2M",
+   "artist_name": "NTE10AM",
+   "release_name": "Halfway to Somewhere",
+   "release_type": "Single",
+   "release_date": "2026-12-24",
+   "release_url": "https://music.amazon.com.au/albums/B0HXLZPWF1",
+   "detected_at": "2026-12-24T11:03:31+00:00"
   }
  },
  "meta": {
