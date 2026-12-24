@@ -48727,6 +48727,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HTYX4KKM",
    "detected_at": "2026-12-05T11:33:15+00:00"
   },
+  "B0HTZBP5CF": {
+   "artist_id": "B07HMDMD1C",
+   "artist_name": "tokiwa",
+   "release_name": "Erinia",
+   "release_type": "Single",
+   "release_date": "2026-12-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HTZBP5CF",
+   "detected_at": "2026-12-24T13:03:46+00:00"
+  },
   "B0HV3BXGK8": {
    "artist_id": "B0963WSQ7H",
    "artist_name": "Paledusk & ano",
@@ -48880,6 +48889,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HVHP8LTG",
    "detected_at": "2026-12-22T13:03:58+00:00"
   },
+  "B0HVHS19Y2": {
+   "artist_id": "B018IA0FLW",
+   "artist_name": "Inori Minase",
+   "release_name": "snow globe factory",
+   "release_type": "Single",
+   "release_date": "2026-12-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HVHS19Y2",
+   "detected_at": "2026-12-24T13:03:46+00:00"
+  },
   "B0HVJPYQ4B": {
    "artist_id": "B07T52LKZ1",
    "artist_name": "Yorushika",
@@ -48978,6 +48996,24 @@
    "release_date": "2026-12-19",
    "release_url": "https://music.amazon.com.au/albums/B0HW9CKY6P",
    "detected_at": "2026-12-18T13:03:42+00:00"
+  },
+  "B0HWCM8ZX7": {
+   "artist_id": "B08YYCJPSW",
+   "artist_name": "The Camelots, Sasuke Haraguchi & Houruri",
+   "release_name": "Kawawatashi",
+   "release_type": "Single",
+   "release_date": "2026-11-29",
+   "release_url": "https://music.amazon.com.au/albums/B0HWCM8ZX7",
+   "detected_at": "2026-12-24T13:03:45+00:00"
+  },
+  "B0HWD354D8": {
+   "artist_id": "B07RC7XB13",
+   "artist_name": "Airi Suzuki",
+   "release_name": "PRIMA",
+   "release_type": "Single",
+   "release_date": "2026-12-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HWD354D8",
+   "detected_at": "2026-12-24T13:03:45+00:00"
   },
   "B0HWDYTT2Q": {
    "artist_id": "B09QCT6L5G",
@@ -49123,6 +49159,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HX7X8SPK",
    "detected_at": "2026-12-22T13:03:57+00:00"
   },
+  "B0HX8S3D3Q": {
+   "artist_id": "B000QKKT0U",
+   "artist_name": "Choko",
+   "release_name": "Sukininattanowa batsubatsubatsu deshita",
+   "release_type": "EP",
+   "release_date": "2026-12-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HX8S3D3Q",
+   "detected_at": "2026-12-24T13:03:46+00:00"
+  },
   "B0HX8VH6FV": {
    "artist_id": "B0D6HJZM97",
    "artist_name": "Wuthering Waves",
@@ -49131,6 +49176,15 @@
    "release_date": "2026-12-22",
    "release_url": "https://music.amazon.com.au/albums/B0HX8VH6FV",
    "detected_at": "2026-12-22T09:03:34+00:00"
+  },
+  "B0HX8YZKD2": {
+   "artist_id": "B000QKKT0U",
+   "artist_name": "Choko",
+   "release_name": "LOVE PALETTE!",
+   "release_type": "Single",
+   "release_date": "2026-12-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HX8YZKD2",
+   "detected_at": "2026-12-24T13:03:45+00:00"
   },
   "B0HXL2JMC5": {
    "artist_id": "B07LH5B3G1",
