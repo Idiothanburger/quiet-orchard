@@ -1276,6 +1276,10 @@
   "B0HFQZSN97": {
    "name": "infinir, Nakuru Aitsuki, Amai Mipu, Hanazono Serena, Hiru, mikage, Akki , Mikito-P, Sena Wataru, Kandelaar, konon & aaaaaaaaaalmond",
    "baselined_at": "2026-10-03T03:54:15+00:00"
+  },
+  "B0HWCYQHD3": {
+   "name": "NemukumoTsukuri",
+   "baselined_at": "2026-12-25T09:33:19+00:00"
   }
  },
  "releases": {
@@ -49006,6 +49010,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HWCM8ZX7",
    "detected_at": "2026-12-24T13:03:45+00:00"
   },
+  "B0HWCXR4PP": {
+   "artist_id": "B0HWCYQHD3",
+   "artist_name": "NemukumoTsukuri",
+   "release_name": "The Flower Above the Clouds",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0HWCXR4PP",
+   "detected_at": "2026-12-25T09:33:19+00:00"
+  },
   "B0HWD354D8": {
    "artist_id": "B07RC7XB13",
    "artist_name": "Airi Suzuki",
@@ -49014,6 +49027,15 @@
    "release_date": "2026-12-25",
    "release_url": "https://music.amazon.com.au/albums/B0HWD354D8",
    "detected_at": "2026-12-24T13:03:45+00:00"
+  },
+  "B0HWD4DKJ7": {
+   "artist_id": "B0HWCYQHD3",
+   "artist_name": "NemukumoTsukuri",
+   "release_name": "The Flower Above the Clouds(instrumental)",
+   "release_type": "",
+   "release_date": "",
+   "release_url": "https://music.amazon.com.au/albums/B0HWD4DKJ7",
+   "detected_at": "2026-12-25T09:33:19+00:00"
   },
   "B0HWDYTT2Q": {
    "artist_id": "B09QCT6L5G",
