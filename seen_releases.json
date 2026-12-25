@@ -49212,6 +49212,15 @@
    "release_date": "2026-12-22",
    "release_url": "https://music.amazon.com.au/albums/B0HXNV37XV",
    "detected_at": "2026-12-25T01:03:25+00:00"
+  },
+  "B0HXQBFZCX": {
+   "artist_id": "B07L2WLZHN",
+   "artist_name": "Tota Kasamura",
+   "release_name": "Omamori Mitaini Kimiwo Mamotte",
+   "release_type": "Single",
+   "release_date": "2026-12-25",
+   "release_url": "https://music.amazon.com.au/albums/B0HXQBFZCX",
+   "detected_at": "2026-12-25T07:03:29+00:00"
   }
  },
  "meta": {
