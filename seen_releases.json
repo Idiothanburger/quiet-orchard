@@ -49127,6 +49127,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HWN7YG7W",
    "detected_at": "2026-12-19T13:03:32+00:00"
   },
+  "B0HWY9WC22": {
+   "artist_id": "B004H0KVA8",
+   "artist_name": "nayuta",
+   "release_name": "TARINAI",
+   "release_type": "Single",
+   "release_date": "2026-12-27",
+   "release_url": "https://music.amazon.com.au/albums/B0HWY9WC22",
+   "detected_at": "2026-12-26T13:03:28+00:00"
+  },
   "B0HWYD4CY2": {
    "artist_id": "B07ZLRW352",
    "artist_name": "Yomii",
@@ -49135,6 +49144,15 @@
    "release_date": "2026-12-20",
    "release_url": "https://music.amazon.com.au/albums/B0HWYD4CY2",
    "detected_at": "2026-12-19T14:33:29+00:00"
+  },
+  "B0HWYK1VYC": {
+   "artist_id": "B084VQSYZM",
+   "artist_name": "La prière",
+   "release_name": "Masterpiece",
+   "release_type": "Album",
+   "release_date": "2026-12-27",
+   "release_url": "https://music.amazon.com.au/albums/B0HWYK1VYC",
+   "detected_at": "2026-12-26T13:03:28+00:00"
   },
   "B0HX3CJGPJ": {
    "artist_id": "B01MYX5MH0",
