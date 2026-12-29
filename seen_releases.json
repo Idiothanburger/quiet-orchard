@@ -49037,6 +49037,15 @@
    "release_url": "https://music.amazon.com.au/albums/B0HWCM8ZX7",
    "detected_at": "2026-12-24T13:03:45+00:00"
   },
+  "B0HWCV59CV": {
+   "artist_id": "B00ISAD4WA",
+   "artist_name": "ぬゆり",
+   "release_name": "naze",
+   "release_type": "Single",
+   "release_date": "2026-12-30",
+   "release_url": "https://music.amazon.com.au/albums/B0HWCV59CV",
+   "detected_at": "2026-12-29T13:03:33+00:00"
+  },
   "B0HWCXR4PP": {
    "artist_id": "B0HWCYQHD3",
    "artist_name": "NemukumoTsukuri",
@@ -49288,6 +49297,15 @@
    "release_date": "2026-12-25",
    "release_url": "https://music.amazon.com.au/albums/B0HXQBFZCX",
    "detected_at": "2026-12-25T07:03:29+00:00"
+  },
+  "B0HY2C87BY": {
+   "artist_id": "B0821MVFBX",
+   "artist_name": "Lilas",
+   "release_name": "Sunny Stroll",
+   "release_type": "Single",
+   "release_date": "2026-12-30",
+   "release_url": "https://music.amazon.com.au/albums/B0HY2C87BY",
+   "detected_at": "2026-12-29T13:03:33+00:00"
   }
  },
  "meta": {
